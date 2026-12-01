@@ -828,3 +828,4 @@ EFCoreDemos/.idea/.idea.EFCoreDemos/.idea/dataSources.xml
 
 # Claude Code agent worktrees
 .claude/worktrees/
+/EFCoreDemos/.idea
