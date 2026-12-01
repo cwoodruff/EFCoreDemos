@@ -1,0 +1,502 @@
+[
+  {
+    "name": "Timmy Novak",
+    "age": 7,
+    "region": "Great Lakes",
+    "isNice": true,
+    "receivedOn": "2026-11-28",
+    "body": "Dear Santa, I want something to build spaceships with. My sister says socks are fine. I have been mostly good this year. I will leave cookies.",
+    "wishList": {
+      "topWish": "Something to build spaceships with",
+      "cookiesPromised": true,
+      "noteToSanta": "Mostly good this year.",
+      "wishes": [
+        {
+          "item": "Something to build spaceships with",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "Socks",
+          "priority": 3,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Priya Raman",
+    "age": 4,
+    "region": "Great Lakes",
+    "isNice": true,
+    "receivedOn": "2026-11-30",
+    "body": "Dear Santa, I want to be a scientist and make potions that bubble and change colors. Mommy helped me write this.",
+    "wishList": {
+      "topWish": "A potion-making science kit",
+      "cookiesPromised": false,
+      "noteToSanta": "Mommy helped write this.",
+      "wishes": [
+        {
+          "item": "Potions that bubble and change colors",
+          "priority": 1,
+          "color": "purple"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Mateo Alvarez",
+    "age": 9,
+    "region": "Southwest",
+    "isNice": true,
+    "receivedOn": "2026-12-01",
+    "body": "Dear Santa, I want a dog more than anything. My dad is allergic, so maybe one that does not shed and never needs a walk. I will leave you cookies and a carrot for the reindeer.",
+    "wishList": {
+      "topWish": "A dog that does not shed or need walks",
+      "cookiesPromised": true,
+      "noteToSanta": "Dad is allergic to dogs.",
+      "wishes": [
+        {
+          "item": "A dog",
+          "priority": 1,
+          "color": "brown"
+        },
+        {
+          "item": "A leash",
+          "priority": 2,
+          "color": "red"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Aiko Tanaka",
+    "age": 8,
+    "region": "Pacific",
+    "isNice": true,
+    "receivedOn": "2026-11-25",
+    "body": "Dear Santa, I want to see the rings of Saturn and the craters on the moon from my backyard. I already know all the constellations.",
+    "wishList": {
+      "topWish": "Something for looking at Saturn and the moon",
+      "cookiesPromised": false,
+      "noteToSanta": null,
+      "wishes": [
+        {
+          "item": "A way to see Saturn's rings",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "A star chart",
+          "priority": 2,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Lars Eriksson",
+    "age": 6,
+    "region": "Nordic",
+    "isNice": true,
+    "receivedOn": "2026-12-02",
+    "body": "Dear Santa, I like LOUD music. I bang on pots and pans every day and Mama says please ask Santa for something else to hit. Cookies will be by the fireplace.",
+    "wishList": {
+      "topWish": "Something loud to bang on",
+      "cookiesPromised": true,
+      "noteToSanta": "Mama is tired of the pots and pans.",
+      "wishes": [
+        {
+          "item": "Something loud to hit",
+          "priority": 1,
+          "color": "red"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Zoe Campbell",
+    "age": 10,
+    "region": "Great Lakes",
+    "isNice": true,
+    "receivedOn": "2026-11-27",
+    "body": "Dear Santa, I want to learn how to write code and tell a robot what to do. I am going to make my own video games someday.",
+    "wishList": {
+      "topWish": "A robot she can program",
+      "cookiesPromised": false,
+      "noteToSanta": null,
+      "wishes": [
+        {
+          "item": "A robot I can program",
+          "priority": 1,
+          "color": "blue"
+        },
+        {
+          "item": "A book about making games",
+          "priority": 2,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Kofi Mensah",
+    "age": 5,
+    "region": "Gulf of Guinea",
+    "isNice": true,
+    "receivedOn": "2026-12-03",
+    "body": "Dear Santa, when I grow up I am going to put out fires and rescue cats from trees. I need a truck with a ladder and a siren. I left cookies last year too.",
+    "wishList": {
+      "topWish": "A fire truck with a ladder and a siren",
+      "cookiesPromised": true,
+      "noteToSanta": null,
+      "wishes": [
+        {
+          "item": "A truck with a ladder and a siren",
+          "priority": 1,
+          "color": "red"
+        },
+        {
+          "item": "A helmet",
+          "priority": 2,
+          "color": "yellow"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Emma Dubois",
+    "age": 7,
+    "region": "Alpine",
+    "isNice": true,
+    "receivedOn": "2026-11-29",
+    "body": "Dear Santa, I love painting sunsets and my cat. My paints are all dried up. Could I have new ones, please? Merci.",
+    "wishList": {
+      "topWish": "New paints",
+      "cookiesPromised": false,
+      "noteToSanta": "Old paints dried up.",
+      "wishes": [
+        {
+          "item": "New paints",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "Big paper",
+          "priority": 2,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Noah Kim",
+    "age": 3,
+    "region": "Pacific",
+    "isNice": true,
+    "receivedOn": "2026-12-04",
+    "body": "Dear Santa, choo choo! I want a train with tracks and a bridge. Daddy wrote this for me.",
+    "wishList": {
+      "topWish": "A train with tracks",
+      "cookiesPromised": false,
+      "noteToSanta": "Daddy wrote this.",
+      "wishes": [
+        {
+          "item": "A choo choo train with a bridge",
+          "priority": 1,
+          "color": "green"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Sofia Rossi",
+    "age": 8,
+    "region": "Alpine",
+    "isNice": true,
+    "receivedOn": "2026-11-26",
+    "body": "Dear Santa, I am going to be an animal doctor. I already give checkups to all my stuffed animals but I have to use a spoon for a stethoscope. Cookies and milk will be on the table.",
+    "wishList": {
+      "topWish": "Animal doctor tools",
+      "cookiesPromised": true,
+      "noteToSanta": "Currently uses a spoon as a stethoscope.",
+      "wishes": [
+        {
+          "item": "Animal doctor tools",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "More patients",
+          "priority": 2,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Liam O'Brien",
+    "age": 11,
+    "region": "Atlantic Isles",
+    "isNice": true,
+    "receivedOn": "2026-12-01",
+    "body": "Dear Santa, I want to ride the dirt trails in the woods behind our house with my cousins. My old bike is too small and has no gears.",
+    "wishList": {
+      "topWish": "A bike for dirt trails",
+      "cookiesPromised": false,
+      "noteToSanta": "Outgrew the old bike.",
+      "wishes": [
+        {
+          "item": "A bike with gears for trails",
+          "priority": 1,
+          "color": "black"
+        },
+        {
+          "item": "A helmet",
+          "priority": 2,
+          "color": "green"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Amara Okafor",
+    "age": 6,
+    "region": "Gulf of Guinea",
+    "isNice": true,
+    "receivedOn": "2026-11-30",
+    "body": "Dear Santa, I want to dig up real dinosaur bones like a paleontologist. I know how to spell paleontologist. Cookies are in the blue tin.",
+    "wishList": {
+      "topWish": "Dinosaur bones to dig up",
+      "cookiesPromised": true,
+      "noteToSanta": "Can spell paleontologist.",
+      "wishes": [
+        {
+          "item": "Dinosaur bones to dig up",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "A big T. rex",
+          "priority": 2,
+          "color": "green"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Oliver Schmidt",
+    "age": 9,
+    "region": "Alpine",
+    "isNice": false,
+    "receivedOn": "2026-12-05",
+    "body": "Dear Santa, I want the fastest race cars in the world and a track to race them on. I am sorry about the thing with the neighbor's snowman.",
+    "wishList": {
+      "topWish": "Fast race cars and a track",
+      "cookiesPromised": false,
+      "noteToSanta": "Apologized for the snowman incident.",
+      "wishes": [
+        {
+          "item": "The fastest race cars and a track",
+          "priority": 1,
+          "color": "orange"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Mia Hernandez",
+    "age": 5,
+    "region": "Southwest",
+    "isNice": true,
+    "receivedOn": "2026-11-28",
+    "body": "Dear Santa, I do not like the dark very much. I would like something that makes my room less dark at bedtime, and stories to read with Abuela. I will leave cookies.",
+    "wishList": {
+      "topWish": "Something to make bedtime less dark",
+      "cookiesPromised": true,
+      "noteToSanta": "Not a fan of the dark.",
+      "wishes": [
+        {
+          "item": "Something to make my room less dark",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "Bedtime stories",
+          "priority": 2,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ethan Clarke",
+    "age": 12,
+    "region": "Atlantic Isles",
+    "isNice": true,
+    "receivedOn": "2026-12-02",
+    "body": "Dear Santa, my best friend lives across the street and we want to send secret messages at night without our phones. I know I am almost too old for this letter.",
+    "wishList": {
+      "topWish": "A way to send secret messages across the street",
+      "cookiesPromised": false,
+      "noteToSanta": "Almost too old for this.",
+      "wishes": [
+        {
+          "item": "A way to send secret messages",
+          "priority": 1,
+          "color": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Hana Suzuki",
+    "age": 7,
+    "region": "Pacific",
+    "isNice": true,
+    "receivedOn": "2026-11-27",
+    "body": "Dear Santa, the pond behind Grandpa's house freezes every winter and I want to glide on it like the big kids. I will leave rice crackers instead of cookies.",
+    "wishList": {
+      "topWish": "Something for gliding on the frozen pond",
+      "cookiesPromised": false,
+      "noteToSanta": "Rice crackers instead of cookies.",
+      "wishes": [
+        {
+          "item": "Something to glide on the frozen pond",
+          "priority": 1,
+          "color": "white"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Lucas Silva",
+    "age": 8,
+    "region": "Southern Cone",
+    "isNice": true,
+    "receivedOn": "2026-12-03",
+    "body": "Dear Santa, I want to score goals like my hero and practice in the yard every day after school. Cookies will be next to the tree.",
+    "wishList": {
+      "topWish": "Something for scoring goals in the yard",
+      "cookiesPromised": true,
+      "noteToSanta": null,
+      "wishes": [
+        {
+          "item": "A ball and a goal",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "Shin guards",
+          "priority": 2,
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Isla MacDonald",
+    "age": 4,
+    "region": "Atlantic Isles",
+    "isNice": true,
+    "receivedOn": "2026-11-29",
+    "body": "Dear Santa, I want a kitty to hug at night. A soft one. Mum says a real one is a no.",
+    "wishList": {
+      "topWish": "A soft kitty to hug",
+      "cookiesPromised": false,
+      "noteToSanta": "Mum vetoed a real cat.",
+      "wishes": [
+        {
+          "item": "A soft kitty to hug at night",
+          "priority": 1,
+          "color": "gray"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ravi Patel",
+    "age": 10,
+    "region": "Great Lakes",
+    "isNice": false,
+    "receivedOn": "2026-12-04",
+    "body": "Dear Santa, I want to learn magic tricks so I can fool my little brother. I promise to stop hiding his shoes. Cookies are on the counter.",
+    "wishList": {
+      "topWish": "Magic tricks",
+      "cookiesPromised": true,
+      "noteToSanta": "Promises to stop hiding his brother's shoes.",
+      "wishes": [
+        {
+          "item": "Magic tricks",
+          "priority": 1,
+          "color": null
+        },
+        {
+          "item": "A top hat",
+          "priority": 2,
+          "color": "black"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Chloe Martin",
+    "age": 6,
+    "region": "Great Lakes",
+    "isNice": true,
+    "receivedOn": "2026-11-26",
+    "body": "Dear Santa, I want to make bracelets for every friend in my class. There are nineteen of us so I need a lot of string.",
+    "wishList": {
+      "topWish": "A kit for making bracelets for friends",
+      "cookiesPromised": false,
+      "noteToSanta": "Nineteen kids in the class.",
+      "wishes": [
+        {
+          "item": "String and beads for bracelets",
+          "priority": 1,
+          "color": "pink"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ben Carter",
+    "age": 9,
+    "region": "Southwest",
+    "isNice": true,
+    "receivedOn": "2026-12-01",
+    "body": "Dear Santa, I want something I can fly high up in the sky and steer from the ground. I will leave cookies and a map of our roof.",
+    "wishList": {
+      "topWish": "Something to fly and steer from the ground",
+      "cookiesPromised": true,
+      "noteToSanta": "Included a map of the roof.",
+      "wishes": [
+        {
+          "item": "Something that flies that I can steer",
+          "priority": 1,
+          "color": "yellow"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Nora Lindqvist",
+    "age": 5,
+    "region": "Nordic",
+    "isNice": true,
+    "receivedOn": "2026-11-30",
+    "body": "Dear Santa, I want knights and a dragon and a tower for the princess to rescue the knights from. The princess does the rescuing.",
+    "wishList": {
+      "topWish": "Knights, a dragon and a tower",
+      "cookiesPromised": false,
+      "noteToSanta": "The princess does the rescuing.",
+      "wishes": [
+        {
+          "item": "Knights and a dragon and a tower",
+          "priority": 1,
+          "color": null
+        }
+      ]
+    }
+  }
+]

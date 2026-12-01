@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NorthPole.Data/NorthPole.Data.csproj" />
+    <Project Path="src/NorthPole.Workshop/NorthPole.Workshop.csproj" />
+  </Folder>
+</Solution>

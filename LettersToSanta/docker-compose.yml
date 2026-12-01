@@ -1,0 +1,12 @@
+# Only needed if you don't already have SQL Server 2025 running.
+# On Apple Silicon this image runs under Rosetta, which Docker Desktop handles for you.
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    container_name: northpole-sql
+    platform: linux/amd64
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "N0rthPole!2026"
+    ports:
+      - "1433:1433"

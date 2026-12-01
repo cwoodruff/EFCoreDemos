@@ -1,0 +1,370 @@
+[
+  {
+    "name": "Star Hauler Brick Set",
+    "description": "620 snap-together bricks for making rockets, shuttles and a launch tower.",
+    "category": "Construction",
+    "minAge": 6,
+    "maxAge": 12,
+    "inStock": 140
+  },
+  {
+    "name": "Moon Base Mega Bricks",
+    "description": "A 1,400-piece lunar outpost with a rover, a landing craft and four astronauts. For patient builders.",
+    "category": "Construction",
+    "minAge": 10,
+    "maxAge": 16,
+    "inStock": 0
+  },
+  {
+    "name": "Junior Rocket Blocks",
+    "description": "Chunky foam blocks that stack into a rocket taller than a toddler.",
+    "category": "Construction",
+    "minAge": 2,
+    "maxAge": 5,
+    "inStock": 80
+  },
+  {
+    "name": "Marble Mountain Run",
+    "description": "Slot-together wooden ramps, funnels and switchbacks for racing marbles downhill.",
+    "category": "Construction",
+    "minAge": 5,
+    "maxAge": 10,
+    "inStock": 95
+  },
+  {
+    "name": "Bubbling Beaker Chemistry Lab",
+    "description": "Real glassware, safety goggles and 40 experiments with reactions that fizz, smoke and change color. Adult supervision required.",
+    "category": "Science",
+    "minAge": 10,
+    "maxAge": 16,
+    "inStock": 60
+  },
+  {
+    "name": "Fizzy Potion Kitchen",
+    "description": "Taste-safe fizz powders, droppers and color tablets for mixing pretend potions that bubble.",
+    "category": "Science",
+    "minAge": 4,
+    "maxAge": 8,
+    "inStock": 120
+  },
+  {
+    "name": "Backyard Bug Explorer Kit",
+    "description": "A magnifier, a net, a bug jar and a field guide for finding beetles and butterflies.",
+    "category": "Science",
+    "minAge": 5,
+    "maxAge": 10,
+    "inStock": 70
+  },
+  {
+    "name": "Starlight Telescope",
+    "description": "A 70mm refractor telescope with a tripod for looking at the moon, planets and star clusters.",
+    "category": "Science",
+    "minAge": 8,
+    "maxAge": 16,
+    "inStock": 45
+  },
+  {
+    "name": "Dino Dig Excavation Kit",
+    "description": "A plaster block with hidden dinosaur bones, plus a chisel, brush and goggles to dig them out.",
+    "category": "Science",
+    "minAge": 6,
+    "maxAge": 11,
+    "inStock": 110
+  },
+  {
+    "name": "Little Drummer Junior Drum Kit",
+    "description": "A five-piece kid-sized drum set with a cymbal, sticks and a stool.",
+    "category": "Music",
+    "minAge": 5,
+    "maxAge": 10,
+    "inStock": 35
+  },
+  {
+    "name": "Tabletop Bongo Pair",
+    "description": "Two small hand drums for tapping out rhythms at the kitchen table.",
+    "category": "Music",
+    "minAge": 3,
+    "maxAge": 8,
+    "inStock": 90
+  },
+  {
+    "name": "Rainbow Keys Keyboard",
+    "description": "A 37-key electronic keyboard with light-up notes and built-in songs.",
+    "category": "Music",
+    "minAge": 4,
+    "maxAge": 10,
+    "inStock": 65
+  },
+  {
+    "name": "Campfire Ukulele",
+    "description": "A soprano ukulele with a songbook of easy four-chord tunes.",
+    "category": "Music",
+    "minAge": 6,
+    "maxAge": 14,
+    "inStock": 50
+  },
+  {
+    "name": "Patch the Plush Puppy",
+    "description": "A soft, floppy-eared stuffed dog with a patch over one eye.",
+    "category": "Plush",
+    "minAge": 1,
+    "maxAge": 8,
+    "inStock": 300
+  },
+  {
+    "name": "Whiskers the Plush Kitten",
+    "description": "A small gray stuffed cat that purrs when you squeeze it.",
+    "category": "Plush",
+    "minAge": 1,
+    "maxAge": 8,
+    "inStock": 280
+  },
+  {
+    "name": "Giant Cuddle Bear",
+    "description": "A four-foot teddy bear for reading nooks and big hugs.",
+    "category": "Plush",
+    "minAge": 2,
+    "maxAge": 10,
+    "inStock": 40
+  },
+  {
+    "name": "Robo-Pup Companion",
+    "description": "A robotic dog that walks, barks, sits and learns tricks. No fur, no feeding, no walks in the rain.",
+    "category": "Electronics",
+    "minAge": 6,
+    "maxAge": 12,
+    "inStock": 55
+  },
+  {
+    "name": "Code Critter Robot",
+    "description": "A programmable robot that teaches coding with drag-and-drop commands on a tablet.",
+    "category": "Electronics",
+    "minAge": 8,
+    "maxAge": 14,
+    "inStock": 75
+  },
+  {
+    "name": "Pocket Pixel Game Player",
+    "description": "A handheld player with 200 built-in retro-style arcade games.",
+    "category": "Electronics",
+    "minAge": 7,
+    "maxAge": 14,
+    "inStock": 130
+  },
+  {
+    "name": "Snap Shot Kids Camera",
+    "description": "A drop-proof digital camera with a wrist strap and silly photo frames.",
+    "category": "Electronics",
+    "minAge": 4,
+    "maxAge": 10,
+    "inStock": 85
+  },
+  {
+    "name": "Over-and-Out Walkie Talkies",
+    "description": "A pair of two-way radios with a half-mile range and a secret-code button.",
+    "category": "Electronics",
+    "minAge": 6,
+    "maxAge": 13,
+    "inStock": 100
+  },
+  {
+    "name": "Sky Racer Remote Control Plane",
+    "description": "A foam radio-controlled airplane that takes off from grass and glides back down.",
+    "category": "Electronics",
+    "minAge": 8,
+    "maxAge": 14,
+    "inStock": 60
+  },
+  {
+    "name": "Trailblazer Balance Bike",
+    "description": "A pedal-free bike for learning to balance before the training wheels come off.",
+    "category": "Outdoor",
+    "minAge": 2,
+    "maxAge": 5,
+    "inStock": 70
+  },
+  {
+    "name": "Summit 20-Inch Mountain Bike",
+    "description": "A seven-speed bike with knobby tires for dirt trails and gravel paths.",
+    "category": "Outdoor",
+    "minAge": 7,
+    "maxAge": 12,
+    "inStock": 30
+  },
+  {
+    "name": "Glide Kick Scooter",
+    "description": "A folding two-wheel scooter with a foot brake.",
+    "category": "Outdoor",
+    "minAge": 5,
+    "maxAge": 11,
+    "inStock": 115
+  },
+  {
+    "name": "Pro Kick Soccer Set",
+    "description": "A size 4 soccer ball with a pop-up goal and a hand pump.",
+    "category": "Outdoor",
+    "minAge": 5,
+    "maxAge": 13,
+    "inStock": 150
+  },
+  {
+    "name": "Backyard Hoops Set",
+    "description": "An adjustable basketball hoop with a junior-sized ball.",
+    "category": "Outdoor",
+    "minAge": 5,
+    "maxAge": 13,
+    "inStock": 65
+  },
+  {
+    "name": "Frostline Ice Skates",
+    "description": "Adjustable ice skates with ankle support for ponds and rinks.",
+    "category": "Outdoor",
+    "minAge": 5,
+    "maxAge": 12,
+    "inStock": 80
+  },
+  {
+    "name": "Snowdrift Sled",
+    "description": "A two-seat wooden sled with steel runners and a pull rope.",
+    "category": "Outdoor",
+    "minAge": 4,
+    "maxAge": 12,
+    "inStock": 90
+  },
+  {
+    "name": "Tackle Box Starter Rod",
+    "description": "A short fishing rod with a push-button reel and a small tackle box.",
+    "category": "Outdoor",
+    "minAge": 6,
+    "maxAge": 14,
+    "inStock": 45
+  },
+  {
+    "name": "Watercolor Studio Set",
+    "description": "24 watercolor paints, three brushes and a pad of heavy paper.",
+    "category": "Art",
+    "minAge": 5,
+    "maxAge": 14,
+    "inStock": 160
+  },
+  {
+    "name": "Mega Marker Art Case",
+    "description": "100 washable markers, crayons and colored pencils in a carrying case.",
+    "category": "Art",
+    "minAge": 3,
+    "maxAge": 10,
+    "inStock": 200
+  },
+  {
+    "name": "Clay Creations Pottery Wheel",
+    "description": "A battery-powered pottery wheel with air-dry clay and glaze paints.",
+    "category": "Art",
+    "minAge": 7,
+    "maxAge": 13,
+    "inStock": 40
+  },
+  {
+    "name": "Friendship Bracelet Loom",
+    "description": "A braiding loom with 20 colors of thread and beads for making bracelets to give away.",
+    "category": "Art",
+    "minAge": 6,
+    "maxAge": 12,
+    "inStock": 125
+  },
+  {
+    "name": "Dragon's Keep Castle",
+    "description": "A fold-out castle with a drawbridge, two knights, a princess and a green dragon.",
+    "category": "Pretend Play",
+    "minAge": 4,
+    "maxAge": 9,
+    "inStock": 70
+  },
+  {
+    "name": "Tiny Chef Play Kitchen",
+    "description": "A wooden play kitchen with a stove, a sink, pots and felt food.",
+    "category": "Pretend Play",
+    "minAge": 3,
+    "maxAge": 7,
+    "inStock": 25
+  },
+  {
+    "name": "Dr. Paws Vet Clinic",
+    "description": "A toy vet kit with a stethoscope, bandages and a carrier for looking after stuffed animals.",
+    "category": "Pretend Play",
+    "minAge": 4,
+    "maxAge": 9,
+    "inStock": 95
+  },
+  {
+    "name": "Rescue Squad Fire Truck",
+    "description": "A fire engine with lights, a siren and a ladder that extends two feet.",
+    "category": "Vehicles",
+    "minAge": 3,
+    "maxAge": 8,
+    "inStock": 105
+  },
+  {
+    "name": "Thunder Track Race Set",
+    "description": "A figure-eight slot car track with two race cars and a lap counter.",
+    "category": "Vehicles",
+    "minAge": 6,
+    "maxAge": 12,
+    "inStock": 60
+  },
+  {
+    "name": "Coastline Wooden Train Set",
+    "description": "A 50-piece wooden railway with a steam engine, a bridge and a station.",
+    "category": "Vehicles",
+    "minAge": 2,
+    "maxAge": 6,
+    "inStock": 85
+  },
+  {
+    "name": "Mystery Mansion Board Game",
+    "description": "A cooperative game where players search rooms for clues before midnight.",
+    "category": "Games",
+    "minAge": 8,
+    "maxAge": 14,
+    "inStock": 75
+  },
+  {
+    "name": "Northern Lights Puzzle",
+    "description": "A 1,000-piece jigsaw puzzle of the aurora over a snowy village.",
+    "category": "Games",
+    "minAge": 9,
+    "maxAge": 16,
+    "inStock": 55
+  },
+  {
+    "name": "Abracadabra Magic Set",
+    "description": "A box of 75 tricks with cards, cups, a wand and a top hat.",
+    "category": "Games",
+    "minAge": 7,
+    "maxAge": 13,
+    "inStock": 65
+  },
+  {
+    "name": "Story Lantern Book Set",
+    "description": "Six illustrated bedtime adventure books in a slipcase.",
+    "category": "Books",
+    "minAge": 3,
+    "maxAge": 8,
+    "inStock": 180
+  },
+  {
+    "name": "Starry Night Projector",
+    "description": "A bedside lamp that slowly turns stars and a moon across the ceiling.",
+    "category": "Bedroom",
+    "minAge": 2,
+    "maxAge": 9,
+    "inStock": 140
+  },
+  {
+    "name": "Cozy Striped Wool Socks",
+    "description": "Three pairs of warm striped socks. Practical. Somebody's sister approved.",
+    "category": "Clothing",
+    "minAge": 3,
+    "maxAge": 16,
+    "inStock": 500
+  }
+]
